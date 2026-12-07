@@ -1,14 +1,14 @@
 ---
-description: 关于如何使用芦笋遥控器，看这篇就够了
+description: 了解芦笋大、小两款遥控器的区别、连接方法和使用教程
 ---
 
 # 🎮 芦笋遥控器
 
 > 关于如何使用芦笋遥控器，看这篇就够了
 
-**芦笋遥控器**是一款全新升级的遥控器产品，支持「**提词器遥控**」 + 「**飞鼠点击**」 + 「**PPT翻页**」 + 「**直录播遥控**」；让直播、录课、口播更自如、更轻松。此外，也支持控制 OBS 等直录播软件。
+**芦笋遥控器**全新升级，有两款遥控器产品：**芦笋遥控器**和**芦笋蓝牙遥控器**。两款遥控器都支持控制手机、平板或电脑端。让直播、录课、口播更自如、更轻松。此外，大遥控器还支持控制 OBS 、直播伴侣、PPT等使用场景。
 
-## 一、遥控器介绍 {#newintroduce}
+## 一、芦笋遥控器介绍 {#newintroduce}
 
 ### 使用教程 {#newtutorial}
 
@@ -45,13 +45,39 @@ description: 关于如何使用芦笋遥控器，看这篇就够了
 
 <ImgCenter><img width="60%" src="/assets/按键说明.png" alt=""></ImgCenter>
 
-## 二、如何获取遥控器 {#newhow}
+## 二、芦笋蓝牙遥控器介绍 {#bluetooth-remote}
 
-> 现在如果你购买芦笋提词器三年会员或终身会员，即可赠送一个芦笋遥控器
+### 手机端使用教程 {#bluetooth-mobile}
+
+<iframe
+  src="https://lusun.com/embed/?id=H6I3gWWSTsW"
+  title="芦笋蓝牙遥控器手机端使用教程"
+  style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0;"
+  allow="fullscreen;clipboard-write"
+></iframe>
+
+### 电脑端使用教程 {#bluetooth-desktop}
+
+<iframe
+  src="https://lusun.com/embed/?id=W2d5eqf0W2J"
+  title="芦笋蓝牙遥控器电脑端使用教程"
+  style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0;"
+  allow="fullscreen;clipboard-write"
+></iframe>
+
+### 如何连接设备使用 {#bluetooth-connect}
+
+1. 将遥控器侧边的开关向上拨，打开遥控器。
+2. 在芦笋提词器 App 中，点击「遥控器」，选择「Lusun-TR3」。
+3. 开始提词，按下遥控器按键即可控制提词。
+
+## 三、如何获取遥控器 {#newhow}
+
+> 现在如果你购买芦笋提词器终身会员，即可赠送一个芦笋遥控器
 
 提词器会员：[购买链接直达](https://tcq.lusun.com/pricing/)
 
-单独购买遥控器（69 元）：[前往遥控器购买页](https://tcq.lusun.com/hardware/)
+单独购买遥控器：[前往遥控器购买页](https://tcq.lusun.com/hardware/)
 
 **售后与保修**：支持 7 天无理由退货（退货不包邮），半年内保修。如需办理质保或换新，可扫描下方二维码联系客服登记换新。
 
@@ -59,7 +85,7 @@ description: 关于如何使用芦笋遥控器，看这篇就够了
 
 <ImgCenter><img src="/assets/tici-qrcode.png" alt="" width="375"></ImgCenter>
 
-## 三、常见问题 {#newfaq}
+## 四、常见问题 {#newfaq}
 
 #### Q1：设备只有 Type-C 接口，没有 USB 接口怎么办？{#newq1}
 
@@ -71,9 +97,9 @@ description: 关于如何使用芦笋遥控器，看这篇就够了
 <img src="/assets/taobaopt.png" alt="" width="50%">
 </div>
 
-#### Q2：新版和旧版遥控器有什么区别？{#newq2}
+#### Q2：大小两款遥控器的区别？{#newq2}
 
-新版是用2.4G USB方式连接的，相较于蓝牙连接更加稳定，还新增了飞鼠功能。
+大遥控器是 2.4G 用 **USB 连接**设备的（适合电脑端、搭配录课控制 PPT、搭配 obs和直播伴侣使用），小遥控器是**蓝牙方式连接**设备的（适合手机/平板使用）。两种遥控器都支持控制 Windows、MacOS、苹果 、安卓等系统使用。
 
 #### Q3：芦笋遥控器支持退货和保修吗？如何办理？{#newq3}
 
