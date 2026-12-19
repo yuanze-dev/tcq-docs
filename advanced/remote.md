@@ -80,6 +80,8 @@ win11 如何开启蓝牙 👉🏻[点击查看](https://jingyan.baidu.com/articl
 
 <ImgCenter><img src="/assets/ykqanjian.png" alt="" width="50%"></ImgCenter>
 
+左右键为提词回退 / 快进，中间键为提词暂停 / 继续，左上角刷新键回到提词开头；上下键是 PPT 翻页；下排的麦克风、摄像头、播放、暂停键是给 OBS 等录制软件使用的。
+
 ## 五、常见问题 {#faq}
 
 #### Q1：电脑端搜索不到 lusun 设备？{#q1}
