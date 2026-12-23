@@ -24,6 +24,8 @@ description: 这里记录了芦笋提词器的常见 FAQ
 
 <ImgCenter><video controls><source src="/assets/直播伴侣.mp4" type="video/mp4" /></video></ImgCenter>
 
+想给滚动字幕配个动态背景？可以免费下载[直播滚动字幕背景视频](/advanced/live-background)。
+
 **问题反馈**
 
 <UserGroup/>

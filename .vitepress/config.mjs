@@ -72,6 +72,10 @@ export default defineConfig({
             text: "🎮 芦笋遥控器",
             link: "/advanced/remote-new",
           },
+          {
+            text: "🌌 直播背景视频",
+            link: "/advanced/live-background",
+          },
           // {
           //   text: "🫡 OBS精品课",
           //   link: "/advanced/obslesson",
